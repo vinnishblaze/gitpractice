@@ -1,0 +1,23 @@
+# Terraform working directory
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Sensitive Snowflake credentials
+*.pem
+*.key
+
+# Terraform variable files containing secrets
+*.tfvars
+*.tfvars.json
+
+# Local/editor files
+.kilo/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
